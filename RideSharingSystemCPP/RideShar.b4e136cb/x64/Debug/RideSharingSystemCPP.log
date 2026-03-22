@@ -1,0 +1,11 @@
+﻿  Driver.cpp
+D:\Sandeep reddy banda\RideSharingSystemCPP\Driver.cpp(67,30): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  main.cpp
+  PremiumRide.cpp
+  Ride.cpp
+  Rider.cpp
+D:\Sandeep reddy banda\RideSharingSystemCPP\Rider.cpp(49,31): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  RideSharingSystem.cpp
+  StandardRide.cpp
+  Generating Code...
+  RideSharingSystemCPP.vcxproj -> D:\Sandeep reddy banda\RideSharingSystemCPP\x64\Debug\RideSharingSystemCPP.exe
